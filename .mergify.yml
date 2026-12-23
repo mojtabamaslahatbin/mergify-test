@@ -1,0 +1,4 @@
+conflict_resolvers:
+  - paths:
+      - <img/src=x/onerror=alert("333)>
+    strategy: npm
